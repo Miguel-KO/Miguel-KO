@@ -12,7 +12,7 @@
 
 - 🌱 I’m currently learning **Game development and Python**
 
-- 👨‍💻 All of my projects are available at [https://miguel-ko.github.io/Miguel-Portfolio/](https://miguel-ko.github.io/Miguel-Portfolio/)
+- 👨‍💻 All of my projects are available at [[https://miguel-ko.github.io/Miguel-Portfolio/](https://miguel-ko.github.io/Miguel-Portfolio/)](https://miguel-ko.github.io/Miguel-OD/)
 
 - 💬 Ask me about **Unreal Engine , python and c++**
 
